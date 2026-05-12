@@ -422,4 +422,4 @@ Understand deployment workflow
 
 "Technology becomes meaningful when it helps people."
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Thanks+For+Checking+Out+This+Project!;Built+With+Passion+And+Creativity+%F0%9F%92%99;React+%2B+Tailwind+CSS+%2B+DaisyUI+%F0%9F%94%A5" alt="Typing SVG" /></div># [Sample Forum site](https://cuet-anynomous-student-forum-2024.netlify.app/)
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Thanks+For+Checking+Out+This+Project!;Built+With+Passion+And+Creativity+%F0%9F%92%99;React+%2B+Tailwind+CSS+%2B+DaisyUI+%F0%9F%94%A5" alt="Typing SVG" /></div>
